@@ -6,7 +6,7 @@ I am very passionate about exploring the world of tech, contributing to this ama
 
 ## 🚀 About Me
 
-I'm a CS student at the University of Texas at El Paso, specializing in data analysis with a minor in finance. I'm deeply focused on the intersection of AI, data systems, and equity—particularly how ML models encode bias and fail communities like the ones I come from.
+I'm a CS student at the University of Texas at El Paso, specializing in data analysis with a minor in finance. I'm deeply focused on the intersection of AI, data systems, and equity, particularly how ML models encode bias and fail communities like the ones I come from.
 My work spans full-stack data pipelines, predictive modeling, and building tools for border communities. I'm also the founder of ColorStack at UTEP, where I lead technical workshops, datathons, and community initiatives around inclusive tech access.
 Currently based in Ciudad Juárez/El Paso border region.
 
