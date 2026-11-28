@@ -38,7 +38,7 @@ Building tools that make data insights actionable for communities
  ## 🏆 Current Projects:
 
 ### - Border Wait Times Forecasting App | Data Analysis + ML + App Development
-Built a full-stack application combining XGBoost time-series forecasting with Flask backend and React frontend. Processed historical CBP border crossing data, engineered features from real-time inputs, and deployed using Docker. Demonstrates data pipeline → model → usable tool.
+Built a full-stack application combining XGBoost time-series forecasting with Flask backend and React frontend. Processed historical CBP border crossing data, engineered features from real-time inputs, and deployed using Docker. 
 
 ## 🧿 Fun Facts
 - When I am not in a dark room coding my eyes off, I am out at the Gym, painting or reading my favorite books. 
